@@ -1,6 +1,6 @@
 // Cotação de moedas do dia.
-const USD = 5.58;    
-const EUR = 6.08; 
+const USD = 5.59;    
+const EUR = 6.07; 
 const GBP = 7.28;
 
 // Obtendo os elementos do formulário.
