@@ -1,5 +1,5 @@
 // Cotação de moedas do dia.
-const USD = 5.72;    
+const USD = 5.71;    
 const EUR = 6.02; 
 const GBP = 7.24;
 
